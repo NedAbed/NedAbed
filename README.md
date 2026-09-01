@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.png">
-  <img src="header-light.png" alt="Nedjm Eddine Abed — full-stack mobile engineer and product designer">
-</picture>
+<img src="header-light.png" alt="Nedjm Eddine Abed — full-stack mobile engineer and product designer">
 
 <br>
 
