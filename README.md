@@ -1,38 +1,41 @@
-# 📱 Nedjm Eddine Abed
-**Mobile Developer & UX/UI Designer | React Native Specialist**
+<picture> <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png"> <img src="assets/header-light.png" alt="Nedjm Eddine Abed — full-stack mobile engineer and product designer"> </picture> <br> <p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="assets/clocko-01-dark.png"> <img src="assets/clocko-01-light.png" width="30%" alt="Clocko — schedule"> </picture> <picture> <source media="(prefers-color-scheme: dark)" srcset="assets/clocko-02-dark.png"> <img src="assets/clocko-02-light.png" width="30%" alt="Clocko — timesheet"> </picture> <picture> <source media="(prefers-color-scheme: dark)" srcset="assets/clocko-03-dark.png"> <img src="assets/clocko-03-light.png" width="30%" alt="Clocko — team"> </picture> </p>
+Clocko
 
-Mobile developer and UX/UI designer specializing in **React Native**, passionate about building clean, scalable, and user-friendly mobile applications. I design, code, build, and publish fully functional apps, ensuring high-quality performance and seamless user experiences. I’m currently expanding my expertise into backend development with **Node.js, Express, and modern databases** to grow into a full-stack mobile developer.
+Enterprise workforce management for shift-based businesses. Sole engineer and designer.
 
----
+Tenant isolation enforced by row-level security in the database, not by checks in the app. Business rules as pure functions, verified against a pinned dataset. Scheduling across locations and timezones — UTC for arithmetic, local for display. Two personas, full design system, dark theme, every state specified.
 
-### 🚀 Currently Learning
-- Backend development with **Node.js & Express**
-- Databases: **MongoDB & SQLite**
-- Advanced state management for mobile applications
+<sub>React Native · Expo · TypeScript · Zustand · Supabase · PostgreSQL</sub>
 
----
+Pre-launch — backend complete and verified. Source private for now.
 
-### 🛠 Languages & Tools
+<br>
+How I work
 
-![My Skills](https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,sqlite,redux,bootstrap,jquery,sass,css,postman,github,figma,photoshop)
+Coding agents execute. The engineering goes into the harness around them.
 
+Versioned context spec — architecture rules, decision log and a pinned dataset the agent works from
+Approval gates — specifications reviewed before anything is generated
+Output verification — artifacts diffed against claimed changes, never trusted
+Routing by task class — with a model tag on each item, so the decision stays auditable
 
----
+<sub>Generated code is unreviewed code until something proves otherwise.</sub>
 
-### 📂 Projects
-Here are some of the apps I’ve designed and developed:  
+<br>
+Stack
 
-1. **🍔 Tasteit** – [GitHub Repository](https://github.com/NedAbed/TasteitApp)  
-   Mobile app for exploring meals with React Native & Expo. Features browsing, meal details, cart management, and checkout functionality.
+Languages TypeScript · JavaScript · SQL
+Mobile React Native · Expo · Zustand · accessibility · design systems
+Backend PostgreSQL · Supabase · row-level security · RPCs · Docker
+Design Figma · design tokens · component libraries · prototyping
 
+<br>
+Before
 
-2. **✈️ TripCoin** – [GitHub Repository](https://github.com/NedAbed/TripcoinApp)  
-   Mobile app for managing trips and expenses, allowing users to track spending, categorize expenses, and view detailed trip summaries efficiently.
+Four years freelancing on Upwork and 99designs — web front ends for international clients, brief through launch. Several came back.
 
-3. **💳 TrueBalance** – [GitHub Repository](https://github.com/NedAbed/TrueBalanceApp)   
-   Mobile app for personal finance management, helping users track income, expenses, and overall balance efficiently with an intuitive interface.
+<sub>Earlier React Native work — <a href="https://github.com/NedAbed/TasteitApp">Tasteit</a> · <a href="https://github.com/NedAbed/TripcoinApp">TripCoin</a> · <a href="https://github.com/NedAbed/TrueBalanceApp">TrueBalance</a></sub>
 
----
+<br>
 
-### 📫 Contact
-- ✉️ **Email:** abed.ned25@gmail.com
+<sub>abed.ned25@gmail.com</sub>
