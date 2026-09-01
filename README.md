@@ -24,9 +24,9 @@
 
 Enterprise workforce management for shift-based businesses. Sole engineer and designer.
 
-Tenant isolation enforced by row-level security in the database, not by checks in the app. Business rules as pure functions, verified against a pinned dataset. Scheduling across locations and timezones — UTC for arithmetic, local for display. Two personas, full design system, dark theme, every state specified.
+Multi-tenant — one company's data can't be reached from another company's session, enforced in the database rather than by checks in the app. Scheduling runs across multiple locations and timezones, including daylight-saving transitions. Two personas, a full design system with dark theme, and every loading, empty, error and offline state specified.
 
-<sub>React Native · Expo · JavaScript · Zustand · Supabase · PostgreSQL</sub>
+<sub>React Native · Expo · TypeScript · Zustand · Supabase · PostgreSQL</sub>
 
 > **Pre-launch** — backend complete and verified. Source private for now.
 
@@ -34,9 +34,9 @@ Tenant isolation enforced by row-level security in the database, not by checks i
 
 ## Stack
 
-**Languages** TypeScript · SQL  
+**Languages** JavaScript · TypeScript · SQL  
 **Mobile** React Native · Expo · Zustand · accessibility · animation  
-**Backend** PostgreSQL · Supabase · row-level security · RPCs · REST APIs · Docker  
+**Backend** PostgreSQL · Supabase · row-level security · REST APIs · Docker  
 **Design** Figma · design systems · design tokens · component libraries · prototyping
 
 <br>
