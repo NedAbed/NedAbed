@@ -11,8 +11,10 @@ Pre-launch, in final testing on staging. Light and dark follow your GitHub theme
 <p>
   <img src="clocko-01-light.png#gh-light-mode-only" width="240" alt="Clock — clocked in on a shift">
   <img src="clocko-01-dark.png#gh-dark-mode-only" width="240" alt="Clock — clocked in on a shift">
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="clocko-04-light.png#gh-light-mode-only" width="240" alt="Week — shifts done, today in progress, an open shift">
   <img src="clocko-04-dark.png#gh-dark-mode-only" width="240" alt="Week — shifts done, today in progress, an open shift">
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="clocko-05-light.png#gh-light-mode-only" width="240" alt="Hours and earnings — estimated pay this week">
   <img src="clocko-05-dark.png#gh-dark-mode-only" width="240" alt="Hours and earnings — estimated pay this week">
 </p>
@@ -28,8 +30,10 @@ Pre-launch, in final testing on staging. Light and dark follow your GitHub theme
 <p>
   <img src="clocko-06-light.png#gh-light-mode-only" width="240" alt="Today — who's in, who's late, labor so far">
   <img src="clocko-06-dark.png#gh-dark-mode-only" width="240" alt="Today — who's in, who's late, labor so far">
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="clocko-02-light.png#gh-light-mode-only" width="240" alt="Schedule — one day in bars">
   <img src="clocko-02-dark.png#gh-dark-mode-only" width="240" alt="Schedule — one day in bars">
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="clocko-07-light.png#gh-light-mode-only" width="240" alt="Timesheets — the week's hours, one to decide">
   <img src="clocko-07-dark.png#gh-dark-mode-only" width="240" alt="Timesheets — the week's hours, one to decide">
 </p>
@@ -45,8 +49,10 @@ Pre-launch, in final testing on staging. Light and dark follow your GitHub theme
 <p>
   <img src="clocko-08-light.png#gh-light-mode-only" width="240" alt="Publish — who gets told, hours and cost before sending">
   <img src="clocko-08-dark.png#gh-dark-mode-only" width="240" alt="Publish — who gets told, hours and cost before sending">
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="clocko-03-light.png#gh-light-mode-only" width="240" alt="Swap decision — cost, coverage and weekly hours">
   <img src="clocko-03-dark.png#gh-dark-mode-only" width="240" alt="Swap decision — cost, coverage and weekly hours">
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="clocko-09-light.png#gh-light-mode-only" width="240" alt="Offline — a punch saved on the phone, waiting to send">
   <img src="clocko-09-dark.png#gh-dark-mode-only" width="240" alt="Offline — a punch saved on the phone, waiting to send">
 </p>
